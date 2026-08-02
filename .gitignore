@@ -190,3 +190,10 @@ uv.lock
 
 # claude
 .claude
+# Generated output — regenerated from the scripts, no reason to version
+baseline_out/
+dng_out/
+portrait_out/
+variants_out/
+test_dng/
+.DS_Store
